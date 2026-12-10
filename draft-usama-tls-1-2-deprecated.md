@@ -19,7 +19,7 @@
 # Change the file extension to match the format (.xml for XML, etc...)
 #
 ###
-title: "TODO - Your title"
+title: "TLS 1.2 is Deprecated"
 abbrev: "TODO - Abbreviation"
 category: info
 

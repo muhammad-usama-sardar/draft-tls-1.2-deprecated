@@ -3,9 +3,9 @@
 
 
 Transport Layer Security                                    M. U. Sardar
-Internet-Draft                                    Your Organization Here
-Intended status: Informational                          10 December 2026
-Expires: 13 June 2027
+Internet-Draft                                                TU Dresden
+Intended status: Informational                          12 December 2026
+Expires: 15 June 2027
 
 
                          TLS 1.2 is Deprecated
@@ -13,7 +13,9 @@ Expires: 13 June 2027
 
 Abstract
 
-   TODO Abstract
+   Following up on the decision not to add post-quantum support for TLS
+   1.2 (RFC9851) and based on the recent cryptanalytic advancements, the
+   use of TLS 1.2 is deprecated.
 
 About This Document
 
@@ -48,7 +50,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 13 June 2027.
+   This Internet-Draft will expire on 15 June 2027.
 
 Copyright Notice
 
@@ -67,50 +69,83 @@ Copyright Notice
 Table of Contents
 
    1.  Introduction
-   2.  Conventions and Definitions
-   3.  Security Considerations
-   4.  IANA Considerations
-   5.  Normative References
+   2.  Security Considerations
+   3.  IANA Considerations
+   4.  References
+     4.1.  Normative References
+     4.2.  Informative References
    Acknowledgments
    Author's Address
 
 1.  Introduction
 
-   TODO Introduction
+   While [RFC9851] specifies that post-quantum (PQ) for TLS 1.2
+   [RFC5246] will not be supported by the TLS WG, it allows for urgent
+   security fixes.  Based on the recent cryptanalytic advancements and
+   advisories such as [NSA], this memo deprecates TLS 1.2.  That is, TLS
+   1.2 MUST NOT be used for new applications and the TLS WG will no
+   longer be responsible for urgent security fixes for TLS 1.2.
 
-2.  Conventions and Definitions
+   TLS 1.3 has received significantly more formal analysis than TLS 1.2,
+   and new applications requiring TLS MUST use TLS 1.3 with PQ instead
+   of TLS 1.2.  Based on our formal analysis, we are not aware of any
+   siginificant security concerns with TLS 1.3, except if remote
+   attestation is prematurely embedded in it [I-D.intra-handshake-fail].
 
-   The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT",
-   "SHOULD", "SHOULD NOT", "RECOMMENDED", "NOT RECOMMENDED", "MAY", and
-   "OPTIONAL" in this document are to be interpreted as described in
-   BCP 14 [RFC2119] [RFC8174] when, and only when, they appear in all
-   capitals, as shown here.
+2.  Security Considerations
 
-3.  Security Considerations
+   The whole document is about security.
 
-   TODO Security
-
-4.  IANA Considerations
+3.  IANA Considerations
 
    This document has no IANA actions.
 
-5.  Normative References
+4.  References
 
-   [RFC2119]  Bradner, S., "Key words for use in RFCs to Indicate
-              Requirement Levels", BCP 14, RFC 2119,
-              DOI 10.17487/RFC2119, March 1997,
-              <https://www.rfc-editor.org/rfc/rfc2119>.
+4.1.  Normative References
 
-   [RFC8174]  Leiba, B., "Ambiguity of Uppercase vs Lowercase in RFC
-              2119 Key Words", BCP 14, RFC 8174, DOI 10.17487/RFC8174,
-              May 2017, <https://www.rfc-editor.org/rfc/rfc8174>.
+   [RFC5246]  Dierks, T. and E. Rescorla, "The Transport Layer Security
+              (TLS) Protocol Version 1.2", RFC 5246,
+              DOI 10.17487/RFC5246, August 2008,
+              <https://www.rfc-editor.org/rfc/rfc5246>.
+
+   [RFC9851]  Salz, R. and N. Aviram, "TLS 1.2 is in Feature Freeze",
+              RFC 9851, DOI 10.17487/RFC9851, July 2026,
+              <https://www.rfc-editor.org/rfc/rfc9851>.
+
+4.2.  Informative References
+
+   [I-D.intra-handshake-fail]
+              Sardar, M. U., Dubeyko, V., Jacquet, J., Bu, S., Huang,
+              C., Song, H., Ercihan, K., Küçük, K. A., Morrison, B.,
+              Bellemare, S., Willems, E., SAINTEN, J. D., Brighindi, M.,
+              Quintyne-Collins, M., Schrock, I., Aboubakarov, I., Gul,
+              A., and V. Malladi, "Early Attestation Ecosystem
+              Considered Very Harmful (CVE-2026-100833, CVE-2026-100835,
+              CVE-2026-108265, CVE-2026-112377, CVE-2026-119344, CVE-
+              2026-92701, CVE-2026-92702, CVE-2026-108362, CVE-
+              2026-145829, CVE-2026-33697, CVE-2026-108361 and others)",
+              Work in Progress, Internet-Draft, draft-intra-handshake-
+              fail-68, 7 December 2026,
+              <https://datatracker.ietf.org/doc/html/draft-intra-
+              handshake-fail-68>.
+
+   [NSA]      NSA, "Immediate Actions to Push Toward Post-Quantum",
+              December 2026, <https://media.defense.gov/2026/
+              Dec/01/2004039413/-1/-1/0/
+              CSA_Immediate_Actions_Push_Toward_PQC.PDF>.
 
 Acknowledgments
 
-   TODO acknowledge.
+   The author is funded by German Research Foundation ("Deutsche
+   Forschungsgemeinschaft.")
+
+   We would like to thank Erik Nygren and John Preuß Mattsson.
 
 Author's Address
 
    Muhammad Usama Sardar
-   Your Organization Here
-   Email: 56355592+muhammad-usama-sardar@users.noreply.github.com
+   Technical University of Dresden
+   Dresden
+   Germany
+   Email: muhammad_usama.sardar@tu-dresden.de

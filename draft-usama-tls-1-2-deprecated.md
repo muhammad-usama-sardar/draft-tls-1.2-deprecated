@@ -56,7 +56,7 @@ While {{RFC9851}} specifies that post-quantum (PQ) for TLS 1.2 {{RFC5246}} will 
 Based on the recent cryptanalytic advancements and advisories such as {{NSA}}, this memo deprecates TLS 1.2.
 That is, TLS 1.2 MUST NOT be used for new applications and the TLS WG will no longer be responsible for urgent security fixes for TLS 1.2.
 
-TLS 1.3 has received significantly more formal analysis than TLS 1.2, and new applications MUST use TLS 1.3 with PQ instead of TLS 1.2.
+TLS 1.3 has received significantly more formal analysis than TLS 1.2, and new applications requiring TLS MUST use TLS 1.3 with PQ instead of TLS 1.2.
 Based on our formal analysis, we are not aware of any siginificant security concerns with TLS 1.3, except if remote attestation is prematurely embedded in it {{I-D.intra-handshake-fail}}.
 
 # Security Considerations {#security}

@@ -29,8 +29,10 @@ author:
     email: "muhammad_usama.sardar@tu-dresden.de"
 
 normative:
+  rfc9846: DOI.10.17487/RFC9846
   RFC5246:
   RFC9851:
+  RFC9852:
 
 informative:
   NSA:
@@ -45,19 +47,25 @@ informative:
 
 --- abstract
 
-Following up on the decision not to add post-quantum support for TLS 1.2 (RFC9851) and based on the recent cryptanalytic advancements, the use of TLS 1.2 is deprecated.
+Following up on the decision (RFC9851 and RFC9852) not to add post-quantum support for TLS 1.2 and based on the recent cryptanalytic advancements, the use of TLS 1.2 is deprecated.
 
 
 --- middle
 
 # Introduction {#intro}
 
-While {{RFC9851}} specifies that post-quantum (PQ) for TLS 1.2 {{RFC5246}} will not be supported by the TLS WG, it allows for urgent security fixes.
+While {{RFC9851}} and {{RFC9852}} specify that Post-Quantum Cryptography (PQC) for TLS 1.2 {{RFC5246}} will not be supported by the TLS WG, it allows for urgent security fixes.
 Based on the recent cryptanalytic advancements and advisories such as {{NSA}}, this memo deprecates TLS 1.2.
-That is, TLS 1.2 MUST NOT be used for new applications and the TLS WG will no longer be responsible for urgent security fixes for TLS 1.2.
+That is:
 
-TLS 1.3 has received significantly more formal analysis than TLS 1.2, and new applications requiring TLS MUST use TLS 1.3 with PQ instead of TLS 1.2.
-Based on our formal analysis, we are not aware of any siginificant security concerns with TLS 1.3, except if remote attestation is prematurely embedded in it {{I-D.intra-handshake-fail}}.
+- new applications MUST NOT negotiate TLS 1.2 and
+- the TLS WG will no longer be responsible for urgent security fixes for TLS 1.2.
+
+TLS 1.3 {{rfc9846}} has received significantly more formal analysis than TLS 1.2, and new applications requiring TLS MUST use TLS 1.3 with PQC instead of TLS 1.2.
+Based on our formal analysis and literature review, we are not aware of any significant security concerns with TLS 1.3 with PQC, except if remote attestation is prematurely embedded in it {{I-D.intra-handshake-fail}}.
+
+# Comparison with RFC9851 and RFC9852
+{{RFC9851}} and {{RFC9852}} allow for urgent security fixes and some exceptions (cf. Section 4 of {{RFC9851}}). This document allows no further changes in TLS 1.2 {{RFC5246}} without any exception.
 
 # Security Considerations {#security}
 

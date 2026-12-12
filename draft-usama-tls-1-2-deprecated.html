@@ -7,7 +7,7 @@
 <title>TLS 1.2 is Deprecated</title>
 <meta content="Muhammad Usama Sardar" name="author">
 <meta content="
-       Following up on the decision not to add post-quantum support for TLS 1.2 (RFC9851) and based on the recent cryptanalytic advancements, the use of TLS 1.2 is deprecated. 
+       Following up on the decision (RFC9851 and RFC9852) not to add post-quantum support for TLS 1.2 and based on the recent cryptanalytic advancements, the use of TLS 1.2 is deprecated. 
     " name="description">
 <meta content="xml2rfc 3.35.0" name="generator">
 <meta content="draft-usama-tls-1-2-deprecated-latest" name="ietf.draft">
@@ -1075,7 +1075,7 @@ svg {
 <h1 id="title">TLS 1.2 is Deprecated</h1>
 <section id="section-abstract">
       <h2 id="abstract"><a href="#abstract" class="selfRef">Abstract</a></h2>
-<p id="section-abstract-1">Following up on the decision not to add post-quantum support for TLS 1.2 (RFC9851) and based on the recent cryptanalytic advancements, the use of TLS 1.2 is deprecated.<a href="#section-abstract-1" class="pilcrow">¶</a></p>
+<p id="section-abstract-1">Following up on the decision (RFC9851 and RFC9852) not to add post-quantum support for TLS 1.2 and based on the recent cryptanalytic advancements, the use of TLS 1.2 is deprecated.<a href="#section-abstract-1" class="pilcrow">¶</a></p>
 </section>
 <section class="note rfcEditorRemove" id="section-note.1">
       <h2 id="name-about-this-document">
@@ -1145,27 +1145,30 @@ svg {
             <p id="section-toc.1-1.1.1" class="keepWithNext"><a href="#section-1" class="auto internal xref">1</a>.  <a href="#name-introduction" class="internal xref">Introduction</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.2">
-            <p id="section-toc.1-1.2.1" class="keepWithNext"><a href="#section-2" class="auto internal xref">2</a>.  <a href="#name-security-considerations" class="internal xref">Security Considerations</a></p>
+            <p id="section-toc.1-1.2.1" class="keepWithNext"><a href="#section-2" class="auto internal xref">2</a>.  <a href="#name-comparison-with-rfc9851-and" class="internal xref">Comparison with RFC9851 and RFC9852</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.3">
-            <p id="section-toc.1-1.3.1" class="keepWithNext"><a href="#section-3" class="auto internal xref">3</a>.  <a href="#name-iana-considerations" class="internal xref">IANA Considerations</a></p>
+            <p id="section-toc.1-1.3.1" class="keepWithNext"><a href="#section-3" class="auto internal xref">3</a>.  <a href="#name-security-considerations" class="internal xref">Security Considerations</a></p>
 </li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4">
-            <p id="section-toc.1-1.4.1"><a href="#section-4" class="auto internal xref">4</a>.  <a href="#name-references" class="internal xref">References</a></p>
-<ul class="compact toc ulBare ulEmpty">
-<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.1">
-                <p id="section-toc.1-1.4.2.1.1"><a href="#section-4.1" class="auto internal xref">4.1</a>.  <a href="#name-normative-references" class="internal xref">Normative References</a></p>
+            <p id="section-toc.1-1.4.1"><a href="#section-4" class="auto internal xref">4</a>.  <a href="#name-iana-considerations" class="internal xref">IANA Considerations</a></p>
 </li>
-              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.4.2.2">
-                <p id="section-toc.1-1.4.2.2.1"><a href="#section-4.2" class="auto internal xref">4.2</a>.  <a href="#name-informative-references" class="internal xref">Informative References</a></p>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.5">
+            <p id="section-toc.1-1.5.1"><a href="#section-5" class="auto internal xref">5</a>.  <a href="#name-references" class="internal xref">References</a></p>
+<ul class="compact toc ulBare ulEmpty">
+<li class="compact toc ulBare ulEmpty" id="section-toc.1-1.5.2.1">
+                <p id="section-toc.1-1.5.2.1.1"><a href="#section-5.1" class="auto internal xref">5.1</a>.  <a href="#name-normative-references" class="internal xref">Normative References</a></p>
+</li>
+              <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.5.2.2">
+                <p id="section-toc.1-1.5.2.2.1"><a href="#section-5.2" class="auto internal xref">5.2</a>.  <a href="#name-informative-references" class="internal xref">Informative References</a></p>
 </li>
             </ul>
 </li>
-          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.5">
-            <p id="section-toc.1-1.5.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-acknowledgments" class="internal xref">Acknowledgments</a></p>
-</li>
           <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.6">
-            <p id="section-toc.1-1.6.1"><a href="#appendix-B" class="auto internal xref"></a><a href="#name-authors-address" class="internal xref">Author's Address</a></p>
+            <p id="section-toc.1-1.6.1"><a href="#appendix-A" class="auto internal xref"></a><a href="#name-acknowledgments" class="internal xref">Acknowledgments</a></p>
+</li>
+          <li class="compact toc ulBare ulEmpty" id="section-toc.1-1.7">
+            <p id="section-toc.1-1.7.1"><a href="#appendix-B" class="auto internal xref"></a><a href="#name-authors-address" class="internal xref">Author's Address</a></p>
 </li>
         </ul>
 </nav>
@@ -1176,55 +1179,79 @@ svg {
       <h2 id="name-introduction">
 <a href="#section-1" class="section-number selfRef">1. </a><a href="#name-introduction" class="section-name selfRef">Introduction</a>
       </h2>
-<p id="section-1-1">While <span>[<a href="#RFC9851" class="cite xref">RFC9851</a>]</span> specifies that post-quantum (PQ) for TLS 1.2 <span>[<a href="#RFC5246" class="cite xref">RFC5246</a>]</span> will not be supported by the TLS WG, it allows for urgent security fixes.
+<p id="section-1-1">While <span>[<a href="#RFC9851" class="cite xref">RFC9851</a>]</span> and <span>[<a href="#RFC9852" class="cite xref">RFC9852</a>]</span> specify that Post-Quantum Cryptography (PQC) for TLS 1.2 <span>[<a href="#RFC5246" class="cite xref">RFC5246</a>]</span> will not be supported by the TLS WG, it allows for urgent security fixes.
 Based on the recent cryptanalytic advancements and advisories such as <span>[<a href="#NSA" class="cite xref">NSA</a>]</span>, this memo deprecates TLS 1.2.
-That is, TLS 1.2 MUST NOT be used for new applications and the TLS WG will no longer be responsible for urgent security fixes for TLS 1.2.<a href="#section-1-1" class="pilcrow">¶</a></p>
-<p id="section-1-2">TLS 1.3 has received significantly more formal analysis than TLS 1.2, and new applications requiring TLS MUST use TLS 1.3 with PQ instead of TLS 1.2.
-Based on our formal analysis, we are not aware of any siginificant security concerns with TLS 1.3, except if remote attestation is prematurely embedded in it <span>[<a href="#I-D.intra-handshake-fail" class="cite xref">I-D.intra-handshake-fail</a>]</span>.<a href="#section-1-2" class="pilcrow">¶</a></p>
+That is:<a href="#section-1-1" class="pilcrow">¶</a></p>
+<ul class="normal">
+<li class="normal" id="section-1-2.1">
+          <p id="section-1-2.1.1">new applications MUST NOT negotiate TLS 1.2 and<a href="#section-1-2.1.1" class="pilcrow">¶</a></p>
+</li>
+        <li class="normal" id="section-1-2.2">
+          <p id="section-1-2.2.1">the TLS WG will no longer be responsible for urgent security fixes for TLS 1.2.<a href="#section-1-2.2.1" class="pilcrow">¶</a></p>
+</li>
+      </ul>
+<p id="section-1-3">TLS 1.3 <span>[<a href="#rfc9846" class="cite xref">rfc9846</a>]</span> has received significantly more formal analysis than TLS 1.2, and new applications requiring TLS MUST use TLS 1.3 with PQC instead of TLS 1.2.
+Based on our formal analysis and literature review, we are not aware of any significant security concerns with TLS 1.3 with PQC, except if remote attestation is prematurely embedded in it <span>[<a href="#I-D.intra-handshake-fail" class="cite xref">I-D.intra-handshake-fail</a>]</span>.<a href="#section-1-3" class="pilcrow">¶</a></p>
+</section>
+</div>
+<div id="comparison-with-rfc9851-and-rfc9852">
+<section id="section-2">
+      <h2 id="name-comparison-with-rfc9851-and">
+<a href="#section-2" class="section-number selfRef">2. </a><a href="#name-comparison-with-rfc9851-and" class="section-name selfRef">Comparison with RFC9851 and RFC9852</a>
+      </h2>
+<p id="section-2-1"><span>[<a href="#RFC9851" class="cite xref">RFC9851</a>]</span> and <span>[<a href="#RFC9852" class="cite xref">RFC9852</a>]</span> allow for urgent security fixes and some exceptions (cf. Section 4 of <span>[<a href="#RFC9851" class="cite xref">RFC9851</a>]</span>). This document allows no further changes in TLS 1.2 <span>[<a href="#RFC5246" class="cite xref">RFC5246</a>]</span> without any exception.<a href="#section-2-1" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="security">
-<section id="section-2">
+<section id="section-3">
       <h2 id="name-security-considerations">
-<a href="#section-2" class="section-number selfRef">2. </a><a href="#name-security-considerations" class="section-name selfRef">Security Considerations</a>
+<a href="#section-3" class="section-number selfRef">3. </a><a href="#name-security-considerations" class="section-name selfRef">Security Considerations</a>
       </h2>
-<p id="section-2-1">The whole document is about security.<a href="#section-2-1" class="pilcrow">¶</a></p>
+<p id="section-3-1">The whole document is about security.<a href="#section-3-1" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="iana">
-<section id="section-3">
+<section id="section-4">
       <h2 id="name-iana-considerations">
-<a href="#section-3" class="section-number selfRef">3. </a><a href="#name-iana-considerations" class="section-name selfRef">IANA Considerations</a>
+<a href="#section-4" class="section-number selfRef">4. </a><a href="#name-iana-considerations" class="section-name selfRef">IANA Considerations</a>
       </h2>
-<p id="section-3-1">This document has no IANA actions.<a href="#section-3-1" class="pilcrow">¶</a></p>
+<p id="section-4-1">This document has no IANA actions.<a href="#section-4-1" class="pilcrow">¶</a></p>
 </section>
 </div>
 <div id="sec-combined-references">
-<section id="section-4">
+<section id="section-5">
       <h2 id="name-references">
-<a href="#section-4" class="section-number selfRef">4. </a><a href="#name-references" class="section-name selfRef">References</a>
+<a href="#section-5" class="section-number selfRef">5. </a><a href="#name-references" class="section-name selfRef">References</a>
       </h2>
 <div id="sec-normative-references">
-<section id="section-4.1">
+<section id="section-5.1">
         <h3 id="name-normative-references">
-<a href="#section-4.1" class="section-number selfRef">4.1. </a><a href="#name-normative-references" class="section-name selfRef">Normative References</a>
+<a href="#section-5.1" class="section-number selfRef">5.1. </a><a href="#name-normative-references" class="section-name selfRef">Normative References</a>
         </h3>
 <dl class="references">
 <dt id="RFC5246">[RFC5246]</dt>
         <dd>
 <span class="refAuthor">Dierks, T.</span> and <span class="refAuthor">E. Rescorla</span>, <span class="refTitle">"The Transport Layer Security (TLS) Protocol Version 1.2"</span>, <span class="seriesInfo">RFC 5246</span>, <span class="seriesInfo">DOI 10.17487/RFC5246</span>, <time datetime="2008-08" class="refDate">August 2008</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc5246">https://www.rfc-editor.org/rfc/rfc5246</a>&gt;</span>. </dd>
 <dd class="break"></dd>
+<dt id="rfc9846">[rfc9846]</dt>
+        <dd>
+<span class="refAuthor">Rescorla, E.</span>, <span class="refTitle">"The Transport Layer Security (TLS) Protocol Version 1.3"</span>, <span class="refContent">RFC Editor</span>, <span class="seriesInfo">DOI 10.17487/rfc9846</span>, <time datetime="2026-07" class="refDate">July 2026</time>, <span>&lt;<a href="https://doi.org/10.17487/rfc9846">https://doi.org/10.17487/rfc9846</a>&gt;</span>. </dd>
+<dd class="break"></dd>
 <dt id="RFC9851">[RFC9851]</dt>
-      <dd>
+        <dd>
 <span class="refAuthor">Salz, R.</span> and <span class="refAuthor">N. Aviram</span>, <span class="refTitle">"TLS 1.2 is in Feature Freeze"</span>, <span class="seriesInfo">RFC 9851</span>, <span class="seriesInfo">DOI 10.17487/RFC9851</span>, <time datetime="2026-07" class="refDate">July 2026</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc9851">https://www.rfc-editor.org/rfc/rfc9851</a>&gt;</span>. </dd>
+<dd class="break"></dd>
+<dt id="RFC9852">[RFC9852]</dt>
+      <dd>
+<span class="refAuthor">Salz, R.</span> and <span class="refAuthor">N. Aviram</span>, <span class="refTitle">"New Protocols Using TLS Must Require TLS 1.3"</span>, <span class="seriesInfo">BCP 195</span>, <span class="seriesInfo">RFC 9852</span>, <span class="seriesInfo">DOI 10.17487/RFC9852</span>, <time datetime="2026-07" class="refDate">July 2026</time>, <span>&lt;<a href="https://www.rfc-editor.org/rfc/rfc9852">https://www.rfc-editor.org/rfc/rfc9852</a>&gt;</span>. </dd>
 <dd class="break"></dd>
 </dl>
 </section>
 </div>
 <div id="sec-informative-references">
-<section id="section-4.2">
+<section id="section-5.2">
         <h3 id="name-informative-references">
-<a href="#section-4.2" class="section-number selfRef">4.2. </a><a href="#name-informative-references" class="section-name selfRef">Informative References</a>
+<a href="#section-5.2" class="section-number selfRef">5.2. </a><a href="#name-informative-references" class="section-name selfRef">Informative References</a>
         </h3>
 <dl class="references">
 <dt id="I-D.intra-handshake-fail">[I-D.intra-handshake-fail]</dt>
